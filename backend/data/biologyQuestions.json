@@ -1,0 +1,1478 @@
+{
+  "multiple_choice_questions": [
+    {
+      "id": 1,
+      "question": "Which one of the following is a disaccharide?",
+      "options": [
+        "(1) Fructose",
+        "(2) Maltose",
+        "(3) Ribose",
+        "(4) Galactose",
+        "(5) Glyceraldehyde"
+      ],
+      "answer": 2
+    
+    },
+    {
+      "id": 2,
+      "question": "Which one of the following properties of water is most directly responsible for maintaining body temperature of warm-blooded animals?",
+      "options": [
+        "(1) High latent heat of fusion",
+        "(2) High adhesive and cohesive forces",
+        "(3) High latent heat of vaporization",
+        "(4) High specific heat",
+        "(5) Polarity"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 3,
+      "question": "Which one of the following structure - function relationships is incorrect?",
+      "options": [
+        "(1) Nucleus - Ribosome synthesis",
+        "(2) Microbodies - Photorespiration in plants",
+        "(3) Lysosomes - Detoxification",
+        "(4) Mitochondria - Synthesis of ATP",
+        "(5) Golgi complex - Synthesis of glycolipids"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 4,
+      "question": "Which one of the following metabolic processes is exergonic?",
+      "options": [
+        "(1) ADP + P → ATP + H2O",
+        "(2) 6CO2 + 6H2O → C6H12O6 + 6O2",
+        "(3) C6H12O6 + 6O2 → 6CO2 + 6H2O",
+        "(4) Amino acids → Protein",
+        "(5) Glycerol + Fatty acids → Fat"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 5,
+      "question": "Description of a type of plant cell is given below. Vacuolated cells, living at maturity, have thin primary cell walls, usually isodiametric, metabolically active, storage cells, found in both primary and secondary tissues of plants. Which of the following cell types fits into the above description?",
+      "options": [
+        "(1) Sieve tube cells",
+        "(2) Companion cells",
+        "(3) Parenchyma cells",
+        "(4) Collenchyma cells",
+        "(5) Sclerenchyma cells"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 6,
+      "question": "The action spectrum of photosynthesis is a graph showing",
+      "options": [
+        "(1) the amount of light absorbed by pigments at different wavelengths of light.",
+        "(2) the amount of light absorbed by pigments at different times of the day.",
+        "(3) the rate of photosynthesis at different wavelengths of light.",
+        "(4) the amount of CO2 absorbed at different wavelengths of light.",
+        "(5) the rate of photosynthesis at different light intensities."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 7,
+      "question": "Members of the group Lycophyta",
+      "options": [
+        "(1) are aquatic.",
+        "(2) produce gametophytes which are non-photosynthetic.",
+        "(3) are always homosporous.",
+        "(4) Have no vascular tissues.",
+        "(5) depend on external water for fertilization."
+      ],
+      "answer": 5
+    },
+    {
+      "id": 8,
+      "question": "Some characteristics of three animals labelled A, B and C are as follows.\n(i) All three animals show bilateral symmetry and cephalization.\n(ii) Alimentary canals of A and B are complete while in C it is incomplete.\n(iii) Gills and dorsal hearts are present only in A and B.\n(iv) A has an exoskeleton, B has an endoskeleton and C does not have an exoskeleton or an endoskeleton.\n\nThe animals labelled A, B and C are respectively",
+      "options": [
+        "(1) prawn, squid and tapeworm.",
+        "(2) snail, tilapia and earthworm.",
+        "(3) sea turtle, tuna and Planaria.",
+        "(4) crab, snail and liver fluke.",
+        "(5) prawn, mussel and tapeworm."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 9,
+      "question": "Which of the following characters could be seen in both Annelida and Echinodermata?\nA - Well developed coelom\nB - Nephridia\nC - External fertilization\nD - Gills\nE - Larval stages\nF - Cephalization",
+      "options": [
+        "(1) B, D and E only",
+        "(2) A, C and D only",
+        "(3) A, C, D and E only",
+        "(4) A, C, D and F only",
+        "(5) A and E only"
+      ],
+      "answer": 5
+    },
+    {
+      "id": 10,
+      "question": "Which one of the following is not a contributory factor for gastritis?",
+      "options": [
+        "(1) Consumption of alcohol",
+        "(2) Skipping breakfast",
+        "(3) Tuberculosis",
+        "(4) Mental Stress",
+        "(5) Consumption of diets deficient in fibres"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 11,
+      "question": "Some respiratory structures found in the animal kingdom are as follows\nA - Lungs\nB - Book lungs\nC - Trachea\nD - Internal gills\nE - External gills\nF - Body covering\nWhich of the above are used by vertebrates for respiratory gas exchange?",
+      "options": [
+        "(1) A only",
+        "(2) A and D only",
+        "(3) A, D and E only",
+        "(4) A, D, E and F only",
+        "(5) A, C, D, E and F only"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 12,
+      "question": "Which of the following processes does not involve active transport of material?",
+      "options": [
+        "(1) Transport of soil mineral nutrients into plant root hair cells.",
+        "(2) Transport of K+ into guard cells during stomatal movement.",
+        "(3) Transport of sugar from mesophyll cells of leaves into sieve tube cells.",
+        "(4) Transport of photosynthetic products from one sieve tube cell to another sieve tube cell.",
+        "(5) Transport of mineral nutrients through cell wall to the symplast."
+      ],
+      "answer": 5
+    },
+    {
+      "id": 13,
+      "question": "A and B are two plant cells adjacent to each other. The ΨP and ΨW values of the two cells are indicated in the diagram [Diagram is implied, assuming standard values leading to the answer].\nWhich one of the following statements is incorrect?",
+      "options": [
+        "(1) Water will move from cell B to cell A.",
+        "(2) Movement of water will occur until ΨW of the two cells are equal",
+        "(3) ΨP of cell A is 1.0 MPa.",
+        "(4) ΨP of cell B is 0.6 MPa.",
+        "(5) The ΨW and ΨP values of normal plant cells are always negative."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 14,
+      "question": "Some statements regarding the basic plan of the blood circulatory system of mammals are given below\nA - Dorsal aorta is formed by the 4th pair of aortic arches of the basic plan.\nB - Carotid arteries are formed by the 2nd pair of aortic arches of the basic plan.\nC - The 3rd and 5th aortic arches of the basic plan are lost.\nD - The 6th pair of aortic arches of the basic plan form pulmonary arteries.\nWhich of the above statements is/are correct?",
+      "options": [
+        "(1) A and D only",
+        "(2) A and B only",
+        "(3) C only",
+        "(4) B and D only",
+        "(5) D only"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 15,
+      "question": "Blood circulatory systems found among animals are as follows\nA - Open circulatory system.\nB - Closed single circulatory system.\nC - Closed double circulatory system.\nWhich of the following indicates in correct order, the animals which possess the above circulatory systems A, B and C?",
+      "options": [
+        "(1) Spider, snail and rat",
+        "(2) Centipede, Ichthyophis and bat",
+        "(3) Crab, earthworm and turtle",
+        "(4) Sea urchin, shark and crow",
+        "(5) Cockroach, Nereis and octopus"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 16,
+      "question": "A person developed a tumor between pons varoli and thalamus affecting the functions carried out by that region of the brain. Which of the following could be most affected by this tumor?",
+      "options": [
+        "(1) Movement of eyes",
+        "(2) Maintenance of balance",
+        "(3) Memory",
+        "(4) Control of respiration",
+        "(5) Speech"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 17,
+      "question": "Which of the following statements regarding a motor neurone of man at the stage of not transmitting an impulse is correct?",
+      "options": [
+        "(1) Inner surface of the plasma membrane of neurone is negatively charged compared to outside due to entering of higher number of anions than that goes out.",
+        "(2) Major anion inside the neurone is Cl-",
+        "(3) Concentration of Na+ and organic anions is higher inside the neurone than outside the neurone.",
+        "(4) Na+/K+ Pump is maintained by active transport that involves carrier proteins.",
+        "(5) Permeability of plasma membrane for Na+ is higher than for K+"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 18,
+      "question": "Which of the following best indicates the site of organ of Corti?",
+      "options": [
+        "(1) Cochlea",
+        "(2) Cochlear canal",
+        "(3) Inner ear",
+        "(4) Membranous labyrinth",
+        "(5) Sacculus"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 19,
+      "question": "Some excretory structures found in the animal kingdom and examples for the animals having those structures are given below. Which of these excretory structure - example combinations is incorrect?",
+      "options": [
+        "(1) Salt glands - Tilapia",
+        "(2) Green glands - Prawn",
+        "(3) Nephridia - Leech",
+        "(4) Flame cells - Bipalium",
+        "(5) Malpighian tubules - Honey bee"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 20,
+      "question": "In man, a well developed centrum, a long neural spine and long transverse processes could be seen in",
+      "options": [
+        "(1) lumbar vertebrae only.",
+        "(2) thoracic vertebrae only.",
+        "(3) lumbar and thoracic vertebrae only.",
+        "(4) 6th cervical, lumbar and thoracic vertebrae only.",
+        "(5) thoracic lumbar and sacral vertebrae only."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 21,
+      "question": "When a cross section of an organ of man was examined under a microscope, ciliated cells, goblet cells and lacunae containing one or two cells were observed. This organ could be the",
+      "options": [
+        "(1) liver",
+        "(2) trachea",
+        "(3) oviduct.",
+        "(4) intestine.",
+        "(5) kidney"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 22,
+      "question": "This question is based on the following animal groups\nA - Crustacea\nB - Vertebrata\nC - Mollusca\nD - Radiolaria\nWhich of the above groups include/includes animals with exoskeletons as well as animals with endoskeletons?",
+      "options": [
+        "(1) B only",
+        "(2) B and C only",
+        "(3) B, C and D only",
+        "(4) A and C only",
+        "(5) A and D only"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 23,
+      "question": "Which one of the following plant tissues/cells contains suberin?",
+      "options": [
+        "(1) Epidermis",
+        "(2) Endodermis",
+        "(3) Sclerides",
+        "(4) Tracheids",
+        "(5) Sieve tubes"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 24,
+      "question": "In angiosperms, which of the following does not develop from the fertilized ovum?",
+      "options": [
+        "(1) Cotyledons",
+        "(2) Plumule",
+        "(3) Radicle",
+        "(4) Endosperm",
+        "(5) Hypocotyl"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 25,
+      "question": "Which one of the following classes of plant hormones are essential for mitosis and cell division?",
+      "options": [
+        "(1) Auxins",
+        "(2) Gibberellins",
+        "(3) Abscisic acid",
+        "(4) Cytokinins",
+        "(5) Ethylene"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 26,
+      "question": "Diploid stage of the life cycle is shortest in",
+      "options": [
+        "(1) Pogonalum",
+        "(2) Nephrolepis",
+        "(3) Selaginella",
+        "(4) Cycas",
+        "(5) Musa"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 27,
+      "question": "This question is based on the following statements regarding the human ovum.\nA - At the time of ovulation, it is in the metaphase of the first meiotic division.\nB - It releases the first polar body immediately after ovulation.\nC - It is multicellular because granular cells of corona radiata are attached to it.\nD - It has a dense cytoplasm with minute amount of yolk.\nE - It is usually fertilized in the Fallopian tube.\nWhich of the above statements is/are correct?",
+      "options": [
+        "(1) A and B only",
+        "(2) A, B and C only",
+        "(3) B, C, D and E only",
+        "(4) D and E only",
+        "(5) E only"
+      ],
+      "answer": 5
+    },
+    {
+      "id": 28,
+      "question": "Which of the following statements regarding seminal fluid of man is correct?",
+      "options": [
+        "(1) Its pH is 6.5 - 7.0",
+        "(2) It contains ascorbic acid",
+        "(3) About 40% of it is secreted by seminal vesicles.",
+        "(4) It contains proteins to provide energy for the movement of sperms.",
+        "(5) It contains substances that help in capacitation of sperms."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 29,
+      "question": "Which of the following are examples for bisexuality, unisexuality and parthenogenesis respectively?",
+      "options": [
+        "(1) Mosquito, prawn, Cycas",
+        "(2) Earthworm, cat, honey bee",
+        "(3) Hibiscus, Dog, Cycas",
+        "(4) Sea urchin, bat, honey bee",
+        "(5) Centipede, Cycas, whale"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 30,
+      "question": "Which of the following is arranged in correct order by size, from largest to smallest?",
+      "options": [
+        "(1) Chromosome -> Gene -> Nucleotide -> Nitrogenous base.",
+        "(2) Codon -> Chromosome -> Gene -> Nucleotide",
+        "(3) Chromosome -> Gene -> Nitrogenous base -> Nucleotide",
+        "(4) Gene -> Chromosome -> Codon -> Nucleotide",
+        "(5) Nucleotide -> Chromosome -> Gene -> Codon"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 31,
+      "question": "Three types of RNA are involved in the synthesis of proteins in cells. Which of the following shows the correct sequence of the participation of the three types of RNA in protein synthesis?",
+      "options": [
+        "(1) mRNA, tRNA, rRNA",
+        "(2) rRNA, tRNA, mRNA",
+        "(3) tRNA, mRNA, rRNA",
+        "(4) tRNA, rRNA, mRNA",
+        "(5) rRNA, mRNA, tRNA"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 32,
+      "question": "In a variety of pea, flower colour red (R) is dominant over white (r) and seed colour yellow (Y) is dominant over green (y). Assume that genes for flower colour and seed colour are on two different chromosomes. When two plants with red flowers and yellow seeds were crossed, 3/4 of the progeny were red flowered with yellow seeds and the remaining 1/4 were white flowered with yellow seeds. The genotypes of the parents are likely to be",
+      "options": [
+        "(1) RRYY and rrYy.",
+        "(2) RrYY and RRYY.",
+        "(3) RrYy and RrYy",
+        "(4) RrYy and RrYY.",
+        "(5) Rryy and RrYy"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 33,
+      "question": "The following are some steps occurring during the process of meiosis.\nA - Formation of four daughter cells\nB - Separation of homologous chromosomes\nC - Exchange of genetic material\nD - Duplication of chromosomes\nE - Division of cytoplasm\nF - Pairing of homologous chromosomes\nWhich of the following is the correct order of steps of meiosis?",
+      "options": [
+        "(1) DCBEFA",
+        "(2) FDBCE",
+        "(3) DFCBEA",
+        "(4) FDECBA",
+        "(5) DBFEBA"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 34,
+      "question": "In Genetic engineering technology several enzymes are used to produce recombinant DNA. Which one of the following enzymes is used to recognize and cut a specific sequence of nucleotide bases in DNA?",
+      "options": [
+        "(1) Exonuclease",
+        "(2) Ligase",
+        "(3) Polymerase",
+        "(4) Restriction endonuclease",
+        "(5) Deoxyribonuclease"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 35,
+      "question": "Which of the following ecosystems has evergreen trees with continuous canopy?",
+      "options": [
+        "(1) Dry mixed evergreen forest",
+        "(2) Thorn forest",
+        "(3) Montane forest",
+        "(4) Tropical rain forest",
+        "(5) Mangrove forest"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 36,
+      "question": "Which of the following statements regarding air pollutants is correct?",
+      "options": [
+        "(1) Sulphur dioxide, oxides of nitrogen and chlorofluorocarbon are found to be associated with high incidence of lung cancer.",
+        "(2) Hydrocarbons and ozone reduce the resistance of the human body to pneumonia.",
+        "(3) Particulate matter and hydrocarbons can be carcinogenic and may reduce primary productivity.",
+        "(4) Carbon monoxide and sulphur dioxide cause eye irritation.",
+        "(5) Ozone cannot be considered as an air pollutant because it contributes to the maintenance of the ozone layer in the atmosphere."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 37,
+      "question": "Some categories of threatened organisms given in the IUCN red data book with examples are given below. Which one of the following IUCN category - example combinations is correct?",
+      "options": [
+        "(1) Extinct - Tuatara",
+        "(2) Critically endangered - Loggerhead turtle",
+        "(3) Endangered - Leatherback Turtle",
+        "(4) Vulnerable - Asian elephant",
+        "(5) Near threatened - Marsh crocodile"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 38,
+      "question": "Which of the following international conventions/protocols is concerned with global climatic change?",
+      "options": [
+        "(1) Basel convention",
+        "(2) Marpol convention",
+        "(3) Montreal protocol",
+        "(4) Kyoto protocol",
+        "(5) Biodiversity convention"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 39,
+      "question": "Which of the following antimicrobial drugs inhibit the growth of bacteria by inhibiting the synthesis of DNA?",
+      "options": [
+        "(1) Penicillin.",
+        "(2) Ciprofloxacin",
+        "(3) Polymyxin",
+        "(4) Erythromycin",
+        "(5) Clotrimazole"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 40,
+      "question": "Which one of the following stages of the nitrogen cycle in nature is carried out by chemoautotrophic bacteria?",
+      "options": [
+        "(1) Proteolysis",
+        "(2) Ammonification",
+        "(3) Nitrification",
+        "(4) Denitrification",
+        "(5) Nitrogen fixation"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 41,
+      "question": "Which of the following characteristics is/are common to Domains Archea and Eukarya?\n(A) Presence of several kinds of RNA Polymerases\n(B) Non-sensitivity to antibiotics\n(C) Presence of branched lipid molecules in the cell membrane\n(D) Absence of peptidoglycans in the cell wall.\n(E) Eukaryotic cellular organization",
+      "options": [
+        "(1) A and D only",
+        "(2) A, B, and D only",
+        "(3) A, D, and E only",
+        "(4) B and C only",
+        "(5) C and E only"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 42,
+      "question": "Which of the following statements regarding essential elements in plants?\n(A) They are components of the structural material in plants.\n(B) Plants cannot complete the life cycles without these nutrients.\n(C) Plants show deficiency symptoms when some of the essential elements are in short supply.\n(D) Atmosphere is the major reservoir of essential elements.\n(E) All essential elements are macronutrient elements.",
+      "options": [
+        "(1) A, B, and C only",
+        "(2) A, B, and C only",
+        "(3) A, B, C, and D only",
+        "(4) B, C, and E only",
+        "(5) A, B, C, D, and E"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 43,
+      "question": "Which of the following statements regarding reflex arcs of man is/are correct?\n(A) They help to control many involuntary actions.\n(B) Responses resulting due to their involvement are automatic.\n(C) They generally consist of two neurones.\n(D) They connect the receptor and effector organs through the autonomic nervous systems.\n(E) They are the functional units of the nervous system.",
+      "options": [
+        "(1) A and B only",
+        "(2) A, B, and E only",
+        "(3) A, B, and C only",
+        "(4) A, B, C, and E only",
+        "(5) A, B, C, D, and E"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 44,
+      "question": "Which of the following statements regarding human skin is/are incorrect?\n(A) All four types of basic tissues can be seen in the dermis.\n(B) It excretes salts and urea.\n(C) Nerve endings do not penetrate into the epidermis.\n(D) Epidermis is a stratified squamous epithelium containing glands.\n(E) It synthesizes vitamin D.",
+      "options": [
+        "(1) A and D only",
+        "(2) C and D only",
+        "(3) A, C, and D only",
+        "(4) A, B, and E only",
+        "(5) A, C, D, and E only"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 45,
+      "question": "Which of the following endocrine glands in man secrete hormones that are responsible for the regulation of functioning of the kidney?\n(A) Hypothalamus, adrenal medulla, posterior pituitary\n(B) Posterior pituitary, adrenal cortex, thymus\n(C) Anterior pituitary, hypothalamus, posterior pituitary\n(D) Hypothalamus, parathyroids, adrenal cortex\n(E) Hypothalamus, thyroid, pancreas.",
+      "options": [
+        "(1) A only",
+        "(2) B only",
+        "(3) C only",
+        "(4) D only",
+        "(5) D and E only"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 46,
+      "question": "Which of the following statements regarding human kidney is/are incorrect?\n(A) Glomeruli of cortical nephrons have fewer number of capillaries than those of juxta-medullary nephrons.\n(B) Water is never reabsorbed actively in the kidney\n(C) Amino acids are actively reabsorbed in the kidney\n(D) Excess of vitamin D is secreted in the kidney\n(E) Thoracic vertebrae are also located at the same level of the kidneys.",
+      "options": [
+        "(1) A and D only",
+        "(2) B and D only",
+        "(3) A, B, and E only",
+        "(4) D and E only",
+        "(5) A, B, D, and E only"
+      ],
+      "answer": 4
+    },
+    {
+      "id": 47,
+      "question": "Which of the following could be seen in a six month old human male foetus?\n(A) Wrinkled skin\n(B) Eyelashes\n(C) Fused eye lids\n(D) Nails extended to the tip of the fingers.\n(E) Scrotum with descended testicles.",
+      "options": [
+        "(1) B and D only",
+        "(2) A, B, and D only",
+        "(3) B, C, and D only",
+        "(4) B, C, D, and E only",
+        "(5) A, B, C, D, and E"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 48,
+      "question": "Which of the above organisms is/are important for the production of vinegar from toddy? (Based on the preceding list of microorganisms A-E)",
+      "microorganisms_list": [
+        "(A) Saccharomyces cerevisiae",
+        "(B) Acetobacter aceti",
+        "(C) Clostridium tetani",
+        "(D) Corynebacterium diptheriae",
+        "(E) Salmonella typhi"
+      ],
+      "options": [
+        "(1) A only",
+        "(2) B only",
+        "(3) A and B only",
+        "(4) B and C only",
+        "(5) A, B, and C only"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 49,
+      "question": "Which of the above organisms produce/produces exotoxins? (Based on the preceding list of microorganisms A-E)",
+      "microorganisms_list": [
+        "(A) Saccharomyces cerevisiae",
+        "(B) Acetobacter aceti",
+        "(C) Clostridium tetani",
+        "(D) Corynebacterium diptheriae",
+        "(E) Salmonella typhi"
+      ],
+      "options": [
+        "(1) C only",
+        "(2) D only",
+        "(3) C and D only",
+        "(4) C, D, and E only",
+        "(5) A, B, C, D, and E"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 50,
+      "question": "Which of the following substances are generally transported in the xylem?\n(A) Nitrates\n(B) Water\n(C) Phosphates\n(D) Vitamins\n(E) Auxins",
+      "options": [
+        "(1) A and B only",
+        "(2) A, B, and C only",
+        "(3) A, B, and C only",
+        "(4) A, B, C, and D only",
+        "(5) A, B, C, D, and E"
+      ],
+      "answer": 2
+    }
+  ],
+  "descriptive_questions": [
+    {
+      "page": 1,
+      "sections": [
+        {
+          "section_id": "1. (A) (i)",
+          "question": "What are the major characteristics that distinguish living from non-living?",
+          "answer": "Major characteristics distinguishing living from non-living include: Organization, Metabolism, Homeostasis, Growth and Development, Reproduction, Response to stimuli, Adaptation, and Evolution."
+        },
+        {
+          "section_id": "1. (A) (ii)",
+          "question": "Living matter is composed of about 92 chemical elements. What are the six most abundant chemical elements in living matter?",
+          "answer": "The six most abundant chemical elements in living matter are Carbon (C), Hydrogen (H), Oxygen (O), Nitrogen (N), Phosphorus (P), and Sulfur (S)."
+        },
+        {
+          "section_id": "1. (A) (iii)",
+          "question": "The most abundant inorganic compound in living matter is water. What are the main functions of water in living organisms?",
+          "answer": "Main functions of water in living organisms include: Solvent for metabolic reactions, Transport medium, Temperature regulation (due to high specific heat and latent heat of vaporization), Lubrication, and Participation in metabolic reactions (e.g., hydrolysis)."
+        },
+        {
+          "section_id": "1. (A) (iv)",
+          "question": "Name two major nitrogen containing polymeric compounds in living organisms and indicate two major functions of each.",
+          "sub_questions": [
+            {
+              "item": "1. Compound",
+              "answer": "Proteins"
+            },
+            {
+              "item": "Functions",
+              "answer": "Enzymatic catalysis, Structural support, Transport, Defense (antibodies), Hormonal signaling, Movement."
+            },
+            {
+              "item": "2. Compound",
+              "answer": "Nucleic Acids (DNA/RNA)"
+            },
+            {
+              "item": "Functions",
+              "answer": "Genetic information storage and transmission (DNA), Protein synthesis (RNA), Regulation of gene expression."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "sections": [
+        {
+          "section_id": "1. (B) (i)",
+          "question": "What are the three major principles on which the cell theory is based?",
+          "answer": "The three major principles on which the cell theory is based are: 1. All living organisms are composed of one or more cells. 2. The cell is the basic unit of structure and function in living organisms. 3. All cells arise from pre-existing cells."
+        },
+        {
+          "section_id": "1. (B) (ii)",
+          "question": "Write four major characteristics unique to prokaryotic organisms.",
+          "answer": "Four major characteristics unique to prokaryotic organisms are: 1. Absence of a membrane-bound nucleus. 2. Absence of membrane-bound organelles. 3. Smaller size compared to eukaryotic cells. 4. Presence of a single, circular chromosome in the nucleoid region. 5. Cell wall often contains peptidoglycan (in bacteria)."
+        },
+        {
+          "section_id": "1. (B) (iii)",
+          "question": "Name two major polymeric compounds found in the plant cell wall.",
+          "answer": "Two major polymeric compounds found in the plant cell wall are Cellulose and Pectin (or Hemicellulose)."
+        },
+        {
+          "section_id": "1. (B) (iv) (a)",
+          "question": "What are microbodies?",
+          "answer": "Microbodies are a diverse group of eukaryotic organelles that contain various enzymes and are involved in metabolic reactions, such as detoxification and breakdown of fatty acids."
+        },
+        {
+          "section_id": "1. (B) (iv) (b)",
+          "question": "State two microbodies commonly found in living organisms and give one function of each",
+          "sub_questions": [
+            {
+              "item": "Type of microbody",
+              "answer": "Peroxisomes"
+            },
+            {
+              "item": "Function",
+              "answer": "Detoxification of harmful substances, fatty acid oxidation, photorespiration in plants."
+            },
+            {
+              "item": "Type of microbody",
+              "answer": "Glyoxysomes (found in plants, especially seeds)"
+            },
+            {
+              "item": "Function",
+              "answer": "Conversion of stored fats into carbohydrates during germination."
+            }
+          ]
+        },
+        {
+          "section_id": "1. (B) (v) (a)",
+          "question": "What are cell junctions?",
+          "answer": "Cell junctions are specialized structures that connect and facilitate communication between adjacent cells, or between cells and the extracellular matrix."
+        },
+        {
+          "section_id": "1. (B) (v) (b)",
+          "question": "State three types of cell junctions found in animal cells and give one function of each.",
+          "sub_questions": [
+            {
+              "item": "Type of cell junction",
+              "answer": "Tight junctions"
+            },
+            {
+              "item": "Function",
+              "answer": "Seal cells together to prevent leakage of extracellular fluid across a layer of epithelial cells."
+            },
+            {
+              "item": "Type of cell junction",
+              "answer": "Desmosomes"
+            },
+            {
+              "item": "Function",
+              "answer": "Fasten cells together into strong sheets."
+            },
+            {
+              "item": "Type of cell junction",
+              "answer": "Gap junctions"
+            },
+            {
+              "item": "Function",
+              "answer": "Provide cytoplasmic channels between adjacent cells for the passage of ions and small molecules."
+            }
+          ]
+        },
+        {
+          "section_id": "1. (C) (i) (a)",
+          "question": "What is catabolism?",
+          "answer": "Catabolism is the set of metabolic pathways that break down molecules into smaller units that are either oxidized to release energy, or used in other anabolic reactions. It is a degradative process."
+        },
+        {
+          "section_id": "1. (C) (i) (b)",
+          "question": "Give one example for a catabolic reaction taking place in a living cell.",
+          "answer": "Cellular respiration (e.g., Glucose oxidation to CO2 and H2O) or Hydrolysis of starch into glucose."
+        },
+        {
+          "section_id": "1. (C) (ii) (a)",
+          "question": "What is anabolism?",
+          "answer": "Anabolism is the set of metabolic pathways that construct molecules from smaller units. These reactions require energy."
+        },
+        {
+          "section_id": "1. (C) (ii) (b)",
+          "question": "Give one example for an anabolic reaction taking place in a living cell?",
+          "answer": "Photosynthesis (synthesis of glucose from CO2 and H2O) or Protein synthesis from amino acids."
+        },
+        {
+          "section_id": "1. (C) (iii) (a)",
+          "question": "What are three major chemical constituent groups of an ATP molecule?",
+          "answer": "The three major chemical constituent groups of an ATP molecule are Adenine (a nitrogenous base), Ribose (a five-carbon sugar), and three Phosphate groups."
+        },
+        {
+          "section_id": "1. (C) (iii) (b)",
+          "question": "Name three sites in a living cell where ATP is produced.",
+          "answer": "Three sites in a living cell where ATP is produced are: Mitochondria (cellular respiration), Cytosol (glycolysis), and Chloroplasts (photosynthesis)."
+        },
+        {
+          "section_id": "1. (C) (iv)",
+          "question": "How do cellular enzymes speed up metabolic reactions in a living cell?",
+          "answer": "Cellular enzymes speed up metabolic reactions by lowering the activation energy required for the reaction to proceed, without being consumed in the reaction."
+        },
+        {
+          "section_id": "1. (C) (v)",
+          "question": "What is the major difference between competitive and non-competitive inhibitors of enzyme activity?",
+          "answer": "Competitive inhibitors bind to the enzyme's active site, competing with the substrate, while non-competitive inhibitors bind to a different site on the enzyme (allosteric site), causing a conformational change that reduces the enzyme's efficiency or ability to bind to the substrate."
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "sections": [
+        {
+          "section_id": "2. (A) (i) (a)",
+          "question": "Label 1, 2, 3 and 4 in the provided DNA diagram.",
+          "sub_questions": [
+            {
+              "item": "1.",
+              "answer": "Phosphate group"
+            },
+            {
+              "item": "2.",
+              "answer": "Deoxyribose sugar"
+            },
+            {
+              "item": "3.",
+              "answer": "Hydrogen bonds"
+            },
+            {
+              "item": "4.",
+              "answer": "Cytosine (C)"
+            }
+          ]
+        },
+        {
+          "section_id": "2. (A) (i) (b)",
+          "question": "Indicate in the diagram a single nucleotide by drawing a circle around it.",
+          "answer": "A circle should be drawn around one phosphate group, one deoxyribose sugar, and one nitrogenous base (e.g., A or G) forming a single nucleotide unit."
+        },
+        {
+          "section_id": "2. (A) (ii)",
+          "question": "How does RNA differ chemically from DNA?",
+          "answer": "RNA differs from DNA in three main ways: RNA contains ribose sugar instead of deoxyribose sugar, RNA contains uracil (U) instead of thymine (T), and RNA is typically single-stranded while DNA is double-stranded."
+        },
+        {
+          "section_id": "2. (A) (iii)",
+          "question": "Name the types of RNA found in an eukaryotic cell and indicate one function of each of them.",
+          "sub_questions": [
+            {
+              "item": "Type of RNA",
+              "answer": "mRNA (messenger RNA)"
+            },
+            {
+              "item": "Function",
+              "answer": "Carries genetic information from DNA in the nucleus to the ribosomes in the cytoplasm for protein synthesis."
+            },
+            {
+              "item": "Type of RNA",
+              "answer": "tRNA (transfer RNA)"
+            },
+            {
+              "item": "Function",
+              "answer": "Transfers specific amino acids to the ribosome during protein synthesis based on the mRNA codons."
+            },
+            {
+              "item": "Type of RNA",
+              "answer": "rRNA (ribosomal RNA)"
+            },
+            {
+              "item": "Function",
+              "answer": "Forms the structural and catalytic core of ribosomes, essential for protein synthesis."
+            }
+          ]
+        },
+        {
+          "section_id": "2. (A) (iv)",
+          "question": "List the main features of the genetic code.",
+          "answer": "The main features of the genetic code are: It is a triplet code (codons), it is degenerate (redundant), it is unambiguous, it is universal (nearly all organisms use the same code), and it contains start and stop signals."
+        },
+        {
+          "section_id": "2. (A) (v)",
+          "question": "Name the enzymes involved in the following stages taking place during self replication of DNA.",
+          "sub_questions": [
+            {
+              "item": "Unwinding of double helix",
+              "answer": "Helicase"
+            },
+            {
+              "item": "Formation of complementary strands of DNA",
+              "answer": "DNA Polymerase"
+            }
+          ]
+        },
+        {
+          "section_id": "2. (B) (i) (a)",
+          "question": "A true breeding dwarf plant with round fruits was crossed with a true breeding tall plant with elongated fruits.\nWhat are the genotypes of parent plants and the progeny of this cross.",
+          "sub_questions": [
+            {
+              "item": "Parent plants",
+              "answer": "rrRR (dwarf, round) x TTtt (tall, elongated)"
+            },
+            {
+              "item": "Progeny",
+              "answer": "RrTt (all tall, round)"
+            }
+          ]
+        },
+        {
+          "section_id": "2. (B) (i) (b)",
+          "question": "The progeny of the above cross was subjected to a test cross.\nAmong the progeny of the test cross, 80% of the plants had parental phenotypes and 20% had recombinant phenotypes.\nWhat are the genotypes of the parent plants and the progeny of the test cross? Indicate the percentage frequency at which each of the genotypes of the progeny has occurred.",
+          "sub_questions": [
+            {
+              "item": "Genotypes of parent plants",
+              "answer": "RrTt (F1 progeny) x rrtt (test cross parent)"
+            },
+            {
+              "item": "Genotypes of progeny",
+              "answer": "RrTt, rrtt, Rrtt, rrTt"
+            },
+            {
+              "item": "Percentage frequency (Write in sequence corresponding to genotypes of progeny)",
+              "answer": "40%, 40%, 10%, 10%"
+            }
+          ]
+        },
+        {
+          "section_id": "2. (B) (i) (c)",
+          "question": "Indicate the possible reason for not producing the different genotypes of the progeny in the above test cross in equal frequencies.",
+          "answer": "The reason for not producing the different genotypes in equal frequencies is gene linkage. The genes for fruit shape and plant height are likely located close together on the same chromosome, leading to fewer recombinant genotypes."
+        },
+        {
+          "section_id": "2. (B) (ii)",
+          "question": "Write two benefits of meiosis in organisms",
+          "answer": "Two benefits of meiosis in organisms are: 1. It ensures the maintenance of a constant chromosome number in sexually reproducing organisms by halving the chromosome number. 2. It introduces genetic variation through crossing over and independent assortment of chromosomes, which is crucial for evolution."
+        },
+        {
+          "section_id": "2. (C) (i)",
+          "question": "What are the major reasons for the dominance of microorganisms in the biosphere?",
+          "answer": "Major reasons for the dominance of microorganisms in the biosphere include: their small size allowing them to occupy diverse niches, rapid reproduction rates, high metabolic versatility, ability to thrive in extreme environments, and crucial roles in biogeochemical cycles."
+        },
+        {
+          "section_id": "2. (C) (ii)",
+          "question": "What are the physical indications seen in food spoiled by microorganisms?",
+          "answer": "Physical indications of food spoiled by microorganisms include: visible mold growth, slime, discoloration, changes in texture (softening, sliminess), gas production (bubbles, swelling of packaging), and unpleasant odors."
+        },
+        {
+          "section_id": "2. (C) (iii) (a)",
+          "question": "What is understood by the terms food borne infections in microbial food spoilage? Give one example of a causative bacterium.",
+          "sub_questions": [
+            {
+              "item": "Food borne infection description",
+              "answer": "Foodborne infection occurs when a person consumes food containing live pathogenic microorganisms, which then multiply in the gastrointestinal tract and cause illness."
+            },
+            {
+              "item": "Example of a causative bacterium",
+              "answer": "Salmonella typhi or Escherichia coli O157:H7"
+            }
+          ]
+        },
+        {
+          "section_id": "2. (C) (iii) (b)",
+          "question": "What is understood by the terms food intoxication in microbial food spoilage? Give one example of a causative bacterium.",
+          "sub_questions": [
+            {
+              "item": "Food intoxication description",
+              "answer": "Food intoxication occurs when a person consumes food containing toxins produced by microorganisms, even if the microorganisms themselves are no longer alive."
+            },
+            {
+              "item": "Example of a causative bacterium",
+              "answer": "Staphylococcus aureus or Clostridium botulinum"
+            }
+          ]
+        },
+        {
+          "section_id": "2. (C) (iv)",
+          "question": "Antibiotics used for the treatment of bacterial infections, inhibit the growth of bacteria by several mechanisms. Name four such mechanisms and corresponding antibiotics.",
+          "sub_questions": [
+            {
+              "item": "Mechanism 1",
+              "answer": "Inhibition of cell wall synthesis"
+            },
+            {
+              "item": "Antibiotic 1",
+              "answer": "Penicillin (or Cephalosporins, Vancomycin)"
+            },
+            {
+              "item": "Mechanism 2",
+              "answer": "Inhibition of protein synthesis"
+            },
+            {
+              "item": "Antibiotic 2",
+              "answer": "Tetracycline (or Erythromycin, Streptomycin)"
+            },
+            {
+              "item": "Mechanism 3",
+              "answer": "Inhibition of nucleic acid synthesis"
+            },
+            {
+              "item": "Antibiotic 3",
+              "answer": "Ciprofloxacin (or Rifampin)"
+            },
+            {
+              "item": "Mechanism 4",
+              "answer": "Disruption of cell membrane function"
+            },
+            {
+              "item": "Antibiotic 4",
+              "answer": "Polymyxin (or Daptomycin)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "sections": [
+        {
+          "section_id": "3. (A) (i)",
+          "question": "What are the structures involved in the formation of human placenta?",
+          "answer": "The human placenta is formed from both maternal and embryonic tissues. The maternal component is derived from the decidua basalis of the uterus, and the embryonic component is derived from the chorion (specifically the chorionic villi)."
+        },
+        {
+          "section_id": "3. (A) (ii)",
+          "question": "Name the hormone produced by the placenta during the initial stages of pregnancy and state its function.",
+          "sub_questions": [
+            {
+              "item": "Hormone",
+              "answer": "Human Chorionic Gonadotropin (hCG)"
+            },
+            {
+              "item": "Function",
+              "answer": "Maintains the corpus luteum in the ovary, which in turn continues to produce progesterone and estrogen, essential for maintaining the uterine lining and preventing menstruation during early pregnancy."
+            }
+          ]
+        },
+        {
+          "section_id": "3. (A) (iii)",
+          "question": "Name the hormones produced by placenta during the later stages of pregnancy.",
+          "answer": "Hormones produced by the placenta during the later stages of pregnancy include Progesterone, Estrogen (specifically estriol), and Human Placental Lactogen (hPL)."
+        },
+        {
+          "section_id": "3. (A) (iv) (a)",
+          "question": "Name the other important substance produced by the placenta in addition to hormones and state its function.",
+          "sub_questions": [
+            {
+              "item": "Substance",
+              "answer": "Enzymes (e.g., placental alkaline phosphatase, oxytocinase)"
+            },
+            {
+              "item": "Function",
+              "answer": "Facilitate various metabolic processes and regulate hormone levels during pregnancy."
+            }
+          ]
+        },
+        {
+          "section_id": "3. (A) (iv) (b)",
+          "question": "Name the hormone that induces the production of the substance stated in (iv) (a) above and state its site/sites of synthesis.",
+          "sub_questions": [
+            {
+              "item": "Hormone",
+              "answer": "Prolactin"
+            },
+            {
+              "item": "Site/Sites of synthesis",
+              "answer": "Anterior pituitary gland"
+            }
+          ]
+        },
+        {
+          "section_id": "3. (A) (v)",
+          "question": "What is the hormone responsible for inhibiting the contraction of myometrium during pregnancy?",
+          "answer": "Progesterone is the hormone responsible for inhibiting the contraction of the myometrium during pregnancy."
+        },
+        {
+          "section_id": "3. (B) (i)",
+          "question": "Name the hormones responsible for the development of milk glands and their ducts.",
+          "sub_questions": [
+            {
+              "item": "Milk glands",
+              "answer": "Progesterone and Human Placental Lactogen (hPL)"
+            },
+            {
+              "item": "Ducts of milk glands",
+              "answer": "Estrogen"
+            }
+          ]
+        },
+        {
+          "section_id": "3. (B) (ii) (a)",
+          "question": "Name the hormone responsible for the production of breast milk and state its site of production",
+          "sub_questions": [
+            {
+              "item": "Hormone",
+              "answer": "Prolactin"
+            },
+            {
+              "item": "Site of production",
+              "answer": "Anterior pituitary gland"
+            }
+          ]
+        },
+        {
+          "section_id": "3. (B) (ii) (b)",
+          "question": "Name the hormone that prevents the secretion of breast milk during pregnancy.",
+          "answer": "High levels of Estrogen and Progesterone (from the placenta) prevent the secretion of breast milk during pregnancy."
+        },
+        {
+          "section_id": "3. (B) (iii)",
+          "question": "What are the major components of breast milk other than water?",
+          "answer": "Major components of breast milk other than water include: Lactose (carbohydrate), Fats (triglycerides), Proteins (e.g., lactalbumin, casein, immunoglobulins), Vitamins, and Minerals."
+        },
+        {
+          "section_id": "3. (B) (iv)",
+          "question": "At what age should supplementary food be introduced to the infant?",
+          "answer": "Supplementary food should generally be introduced to the infant around 6 months of age."
+        },
+        {
+          "section_id": "3. (B) (v)",
+          "question": "Until what age should breast feeding be continued to the child?",
+          "answer": "Breastfeeding is recommended to continue until the child is 2 years old or beyond, alongside appropriate complementary foods."
+        },
+        {
+          "section_id": "3. (C) (i) (a)",
+          "question": "What are the methods of asexual reproduction seen among organisms? Give one example for each method",
+          "sub_questions": [
+            {
+              "item": "Method",
+              "answer": "Binary Fission"
+            },
+            {
+              "item": "Example",
+              "answer": "Bacteria, Amoeba"
+            },
+            {
+              "item": "Method",
+              "answer": "Budding"
+            },
+            {
+              "item": "Example",
+              "answer": "Yeast, Hydra"
+            },
+            {
+              "item": "Method",
+              "answer": "Fragmentation/Regeneration"
+            },
+            {
+              "item": "Example",
+              "answer": "Starfish, Planaria"
+            },
+            {
+              "item": "Method",
+              "answer": "Spore Formation"
+            },
+            {
+              "item": "Example",
+              "answer": "Fungi, Ferns"
+            },
+            {
+              "item": "Method",
+              "answer": "Vegetative Propagation"
+            },
+            {
+              "item": "Example",
+              "answer": "Potatoes (tubers), Strawberries (runners)"
+            }
+          ]
+        },
+        {
+          "section_id": "3. (C) (i) (b)",
+          "question": "What are the advantages of asexual reproduction?",
+          "answer": "Advantages of asexual reproduction include: rapid population growth, no need for a mate, production of genetically identical offspring (favorable traits are preserved), and survival in stable environments."
+        },
+        {
+          "section_id": "3. (C) (ii)",
+          "question": "What are the methods widely used by local farmers to propagate each of the crops listed below?",
+          "sub_questions": [
+            {
+              "item": "Sugarcane",
+              "answer": "Stem cuttings"
+            },
+            {
+              "item": "Mango",
+              "answer": "Grafting or Budding"
+            },
+            {
+              "item": "Potato",
+              "answer": "Tuber sections (eyes)"
+            },
+            {
+              "item": "Banana",
+              "answer": "Suckers (offsets)"
+            }
+          ]
+        },
+        {
+          "section_id": "3. (C) (iii)",
+          "question": "What is alternation of generations in plants?",
+          "answer": "Alternation of generations in plants is a life cycle in which there are two distinct multicellular stages: a diploid sporophyte that produces spores by meiosis, and a haploid gametophyte that produces gametes by mitosis. These two generations alternate with each other."
+        },
+        {
+          "section_id": "3. (C) (iv)",
+          "question": "An outline of the life cycle of Selaginella is given below. Name a-f.",
+          "sub_questions": [
+            {
+              "item": "a",
+              "answer": "Microspore"
+            },
+            {
+              "item": "b",
+              "answer": "Microspore"
+            },
+            {
+              "item": "c",
+              "answer": "Megaspore"
+            },
+            {
+              "item": "d",
+              "answer": "Egg (female gamete)"
+            },
+            {
+              "item": "e",
+              "answer": "Sperm (male gamete)"
+            },
+            {
+              "item": "f",
+              "answer": "Embryo"
+            }
+          ]
+        },
+        {
+          "section_id": "3. (C) (v)",
+          "question": "In the above life cycle, during the formation of which structures/parts does meiosis occur?",
+          "answer": "In the given life cycle of Selaginella, meiosis occurs during the formation of microspores (within microsporangium) and megaspores (within megasporangium)."
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "sections": [
+        {
+          "section_id": "4. (A) (i)",
+          "question": "State three main types of skeletons found among animals and as an example for each of these, name a phylum which includes the animals having only that particular skeleton type.",
+          "sub_questions": [
+            {
+              "item": "Skeleton type a",
+              "answer": "Hydrostatic Skeleton"
+            },
+            {
+              "item": "Phylum",
+              "answer": "Annelida (e.g., earthworm) or Cnidaria (e.g., jellyfish)"
+            },
+            {
+              "item": "Skeleton type b",
+              "answer": "Exoskeleton"
+            },
+            {
+              "item": "Phylum",
+              "answer": "Arthropoda (e.g., insects, crustaceans)"
+            },
+            {
+              "item": "Skeleton type c",
+              "answer": "Endoskeleton"
+            },
+            {
+              "item": "Phylum",
+              "answer": "Chordata (e.g., vertebrates) or Echinodermata (e.g., starfish)"
+            }
+          ]
+        },
+        {
+          "section_id": "4. (A) (ii)",
+          "question": "Name the three main types of cells found in bone tissue of man, and state the function of each of these types.",
+          "sub_questions": [
+            {
+              "item": "Type of cell a",
+              "answer": "Osteoblasts"
+            },
+            {
+              "item": "Function",
+              "answer": "Bone-forming cells, synthesize and secrete the organic matrix of bone (osteoid)."
+            },
+            {
+              "item": "Type of cell b",
+              "answer": "Osteocytes"
+            },
+            {
+              "item": "Function",
+              "answer": "Mature bone cells, maintain the bone matrix and play a role in calcium homeostasis."
+            },
+            {
+              "item": "Type of cell c",
+              "answer": "Osteoclasts"
+            },
+            {
+              "item": "Function",
+              "answer": "Bone-resorbing cells, break down bone matrix for remodeling and calcium release."
+            }
+          ]
+        },
+        {
+          "section_id": "4. (A) (iii)",
+          "question": "State the functions carried out by the skeletal system of man.",
+          "answer": "Functions of the human skeletal system include: Support (provides framework), Protection (of internal organs), Movement (levers for muscles), Mineral storage (calcium, phosphate), Blood cell production (hematopoiesis in bone marrow), and Endocrine regulation (e.g., osteocalcin)."
+        },
+        {
+          "section_id": "4. (B) (i)",
+          "question": "Name the bones labelled a-e in the provided human skull diagram.",
+          "sub_questions": [
+            {
+              "item": "a",
+              "answer": "Parietal bone"
+            },
+            {
+              "item": "b",
+              "answer": "Frontal bone"
+            },
+            {
+              "item": "c",
+              "answer": "Nasal bone"
+            },
+            {
+              "item": "d",
+              "answer": "Maxilla (upper jaw)"
+            },
+            {
+              "item": "e",
+              "answer": "Mandible (lower jaw)"
+            }
+          ]
+        },
+        {
+          "section_id": "4. (B) (ii)",
+          "question": "What are the functions of the bone labelled as e?",
+          "answer": "The bone labeled 'e' is the mandible. Its functions include: holding the lower teeth, forming the lower part of the oral cavity, facilitating chewing (mastication), and contributing to speech articulation."
+        },
+        {
+          "section_id": "4. (B) (iii)",
+          "question": "Name f and g (in the human skull diagram) and state their function.",
+          "sub_questions": [
+            {
+              "item": "f",
+              "answer": "Temporal bone"
+            },
+            {
+              "item": "g",
+              "answer": "Zygomatic bone (cheekbone)"
+            },
+            {
+              "item": "function",
+              "answer": "Temporal bone: protects the brain, forms part of the side and base of the skull, houses structures of the ear. Zygomatic bone: forms the prominence of the cheek and part of the lateral and inferior orbital walls, provides attachment for masticatory muscles."
+            }
+          ]
+        },
+        {
+          "section_id": "4. (B) (iv) (a)",
+          "question": "Of the bones labelled a-e, name two bones that contain sinuses?",
+          "answer": "Two bones that contain sinuses are: Frontal bone (b) and Maxilla (d)."
+        },
+        {
+          "section_id": "4. (B) (iv) (b)",
+          "question": "What are the functions of these sinuses?",
+          "answer": "The functions of these sinuses include: lightening the weight of the skull, resonating chambers for the voice, and producing mucus to moisturize the nasal cavity."
+        },
+        {
+          "section_id": "4. (C) (i)",
+          "question": "What are the types of movements seen in plants? Give one example for each.",
+          "sub_questions": [
+            {
+              "item": "Type of movement",
+              "answer": "Tropic movements (tropisms)"
+            },
+            {
+              "item": "Example",
+              "answer": "Phototropism (growth towards light), Gravitropism (growth in response to gravity)"
+            },
+            {
+              "item": "Type of movement",
+              "answer": "Nastic movements"
+            },
+            {
+              "item": "Example",
+              "answer": "Thigmonasty (touch response in Mimosa pudica), Nyctinasty (sleep movements of leaves)"
+            },
+            {
+              "item": "Type of movement",
+              "answer": "Growth movements"
+            },
+            {
+              "item": "Example",
+              "answer": "Growth of roots and shoots"
+            }
+          ]
+        },
+        {
+          "section_id": "4. (C) (ii) (a)",
+          "question": "Auxin was the first plant growth substance discovered. What is its chemical name?",
+          "answer": "The chemical name for the most common natural auxin is Indole-3-acetic acid (IAA)."
+        },
+        {
+          "section_id": "4. (C) (ii) (b)",
+          "question": "Name the parts of the plants where auxins are synthesized.",
+          "answer": "Auxins are primarily synthesized in actively growing regions of the plant, such as shoot apical meristems, young leaves, and developing seeds and fruits."
+        },
+        {
+          "section_id": "4. (C) (iii)",
+          "question": "What are the major effects of auxins on plants?",
+          "answer": "Major effects of auxins on plants include: cell elongation (especially in shoots), apical dominance, formation of adventitious roots, fruit development, and inhibition of lateral bud growth."
+        },
+        {
+          "section_id": "4. (C) (iv)",
+          "question": "What are the commercial applications of auxins?",
+          "answer": "Commercial applications of auxins include: promoting rooting of cuttings, preventing premature fruit drop, thinning fruits, and use as herbicides (synthetic auxins)."
+        },
+        {
+          "section_id": "4. (C) (v)",
+          "question": "What are the other growth regulators produced in plants?",
+          "answer": "Other growth regulators produced in plants include: Gibberellins, Cytokinins, Abscisic acid, and Ethylene."
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "sections": [
+        {
+          "section_id": "5. (a)",
+          "question": "What are mutations?",
+          "answer": "Mutations are heritable changes in the genetic material (DNA or RNA) of an organism."
+        },
+        {
+          "section_id": "5. (b)",
+          "question": "Explain the types of mutations and their causative factors.",
+          "answer": "Types of mutations include gene mutations (point mutations like substitutions, insertions, deletions) and chromosomal mutations (changes in chromosome number or structure like deletions, duplications, inversions, translocations). Causative factors can be spontaneous (errors during DNA replication or repair) or induced by mutagens (physical agents like UV radiation, X-rays; chemical agents like certain chemicals)."
+        },
+        {
+          "section_id": "5. (c)",
+          "question": "What is the significance of mutations in evolution?",
+          "answer": "Mutations are the primary source of new genetic variation within a population. This variation provides the raw material upon which natural selection can act, leading to evolutionary change and adaptation to changing environments."
+        },
+        {
+          "section_id": "5. (d)",
+          "question": "Briefly discuss human genetic disorders caused by mutations.",
+          "answer": "Human genetic disorders caused by mutations can range from single-gene disorders (e.g., Sickle Cell Anemia, Cystic Fibrosis caused by point mutations) to chromosomal disorders (e.g., Down Syndrome caused by an extra chromosome 21). These mutations can lead to faulty proteins, altered gene dosage, or structural changes affecting normal physiological function."
+        },
+        {
+          "section_id": "6. (a)",
+          "question": "Giving suitable examples, state the four physiological groups of microorganisms recognized on the basis of their relation to molecular oxygen.",
+          "answer": "The four physiological groups of microorganisms based on their relation to molecular oxygen are:\n1. Obligate aerobes: Require oxygen for growth (e.g., Mycobacterium tuberculosis).\n2. Obligate anaerobes: Cannot grow in the presence of oxygen; oxygen is toxic (e.g., Clostridium tetani).\n3. Facultative anaerobes: Can grow with or without oxygen, but prefer oxygen (e.g., Escherichia coli).\n4. Microaerophiles: Require oxygen but only at low concentrations (e.g., Helicobacter pylori)."
+        },
+        {
+          "section_id": "6. (b)",
+          "question": "Describe, with underlying principles, the methods used to control microorganisms in the preparation of glassware and culture media in a microbiological laboratory.",
+          "answer": "Methods to control microorganisms in a microbiological laboratory include:\n1. Sterilization: Achieves complete destruction or removal of all forms of microbial life.\n   - Autoclaving: Uses moist heat (steam under pressure) at 121°C and 15 psi for 15-20 minutes. Principle: high temperature and pressure denature proteins and destroy microbial structures. Used for culture media, heat-stable glassware.\n   - Hot air oven: Uses dry heat at 160-180°C for 1-2 hours. Principle: high dry heat causes oxidation and desiccation of microbial components. Used for dry glassware, metal instruments.\n2. Filtration: Removes microorganisms from heat-sensitive liquids or gases.\n   - Membrane filtration: Passing liquids through filters with pore sizes (e.g., 0.22 µm) small enough to retain bacteria. Principle: physical exclusion. Used for sterilizing heat-labile solutions like vitamins, antibiotics.\n3. Disinfection (for surfaces/benches, not typically for sterile media/glassware directly): Reduces the number of viable microorganisms.\n   - Chemical disinfectants (e.g., 70% ethanol): Denature proteins and dissolve lipids. Used for wiping down work surfaces."
+        },
+        {
+          "section_id": "7. (a)",
+          "question": "Describe the different pathways of movement of water from soil solution into xylem of a plant root with reference to the basic principles underlying the movement of water across plant cells.",
+          "answer": "Water moves from the soil solution into the xylem of a plant root primarily by osmosis, driven by differences in water potential (Ψw). Water potential is influenced by solute potential (Ψs) and pressure potential (Ψp). Water moves from an area of higher water potential to an area of lower water potential.\nThere are three main pathways for water movement:\n1. Apoplast pathway: Water moves through the continuous network of cell walls and intercellular spaces, without crossing any cell membranes. This pathway offers little resistance until it reaches the endodermis.\n2. Symplast pathway: Water moves through the cytoplasm of cells, passing from one cell to the next via plasmodesmata (cytoplasmic connections). In this pathway, water must cross the plasma membrane upon entering the first cortical cell, but then moves intracellularly.\n3. Transmembrane pathway: Water repeatedly crosses the plasma membranes of cortical cells, entering and exiting cells as it moves towards the stele. This involves passage through aquaporins, water channel proteins in the plasma membrane.\nAt the endodermis, the Casparian strip, a waxy band in the cell walls, blocks the apoplast pathway, forcing all water to enter the symplast pathway. This allows the plant to regulate the uptake of water and solutes into the vascular tissue, ensuring only essential substances reach the xylem."
+        },
+        {
+         "section_id": "7. (b)",
+         "question": "Describe how the solute potential of cells of a Rhoeo leaf is determined in the laboratory.",
+          "answer": "To determine the solute potential (Ψs) of Rhoeo leaf cells in the laboratory, the plasmolytic method is commonly used:\n1. Prepare a series of sucrose solutions of known, increasing concentrations (e.g., 0.1 M, 0.2 M, 0.3 M, etc.). These solutions will have progressively lower (more negative) solute potentials.\n2. Cut uniform small pieces of Rhoeo leaf epidermis (which contains colored vacuoles, making plasmolysis visible).\n3. Place a few epidermal pieces into each sucrose solution on separate microscope slides and cover with a coverslip.\n4. Allow the leaf pieces to equilibrate for a set period (e.g., 20-30 minutes) to allow water movement.\n5. Observe the cells under a microscope. Look for the percentage of plasmolyzed cells (where the plasma membrane has pulled away from the cell wall due to water loss).\n6. Identify the sucrose solution concentration at which 50% of the cells show incipient plasmolysis (just beginning to plasmolyze, with the plasma membrane barely pulling away). This point indicates that the water potential of the external solution is equal to the water potential of the cell sap.\n7. At incipient plasmolysis, the pressure potential (Ψp) of the cell is considered to be zero. Therefore, at this point, the water potential (Ψw) of the external solution is approximately equal to the solute potential (Ψs) of the cell sap (since Ψw = Ψs + Ψp, and Ψp is 0).\n8. The solute potential of the sucrose solution that causes incipient plasmolysis can be calculated using the formula: Ψs = -iCRT, where 'i' is the ionization constant, 'C' is the molar concentration, 'R' is the pressure constant, and 'T' is the temperature in Kelvin. This calculated value will be the approximate solute potential of the Rhoeo leaf cells."
+        },
+        {
+          "section_id": "8. (a)",
+          "question": "Explain what is meant by nutrition.",
+          "answer": "Nutrition refers to the process by which living organisms obtain and utilize food substances (nutrients) necessary for survival, growth, metabolism, and repair of tissues. It involves the intake of food, its digestion, absorption of nutrients, assimilation into the body's cells, and elimination of waste products."
+        },
+        {
+          "section_id": "8. (b)",
+          "question": "Giving suitable examples describe the different modes of nutrition found among organisms.",
+          "answer": "Different modes of nutrition found among organisms include:\n1. Autotrophic nutrition: Organisms produce their own food from simple inorganic substances.\n   - Photoautotrophs: Use light energy to synthesize organic compounds (e.g., plants, algae, cyanobacteria).\n   - Chemoautotrophs: Obtain energy by oxidizing inorganic substances (e.g., nitrifying bacteria, sulfur bacteria).\n2. Heterotrophic nutrition: Organisms obtain food by consuming other organisms or organic matter.\n   - Holozoic nutrition: Involves ingestion, digestion, absorption, and assimilation of solid or liquid organic food. (e.g., humans, animals).\n     - Herbivores: Feed on plants (e.g., cow).\n     - Carnivores: Feed on animals (e.g., lion).\n     - Omnivores: Feed on both plants and animals (e.g., human).\n   - Saprophytic (Saprotrophic) nutrition: Organisms obtain nutrients from dead and decaying organic matter by secreting digestive enzymes externally and absorbing the digested products (e.g., fungi, bacteria).\n   - Parasitic nutrition: Organisms (parasites) live in or on another living organism (host) and obtain nutrients from it, often harming the host (e.g., tapeworm in humans, Cuscuta on plants).\n   - Symbiotic nutrition: Two different organisms live in close association, and both benefit from the relationship (e.g., lichens - algae and fungi, rhizobium bacteria in leguminous plants)."
+        },
+        {
+          "section_id": "9. (a)",
+          "question": "Describe the structure of the cerebrum, of man.",
+          "answer": "The cerebrum is the largest and most complex part of the human brain, located in the anterior and superior part of the cranial cavity. It is divided into two cerebral hemispheres (right and left) by a deep longitudinal fissure. The outer layer is the cerebral cortex, composed of gray matter (neuron cell bodies, dendrites, unmyelinated axons, and glial cells), which is highly folded into gyri (ridges) and sulci (grooves), significantly increasing its surface area. Beneath the cortex lies the white matter, consisting mainly of myelinated axons that connect different areas of the brain. Deep within the white matter are basal nuclei (ganglia), masses of gray matter involved in motor control. Each hemisphere is further divided into four main lobes: frontal, parietal, temporal, and occipital, named after the overlying skull bones. The two hemispheres are connected by a large bundle of white matter called the corpus callosum, allowing communication between them."
+        },
+        {
+          "section_id": "9. (b)",
+          "question": "Briefly explain the functions of the cerebrum of man.",
+          "answer": "The cerebrum is responsible for higher-level functions in humans. Its functions include:\n1. Voluntary movements: The primary motor cortex (in the frontal lobe) controls conscious control of skeletal muscles.\n2. Sensory perception: Different areas process sensory information (e.g., somatosensory cortex for touch, pain; visual cortex for sight; auditory cortex for hearing).\n3. Language: Broca's area (speech production) and Wernicke's area (language comprehension) are crucial for communication.\n4. Learning and memory: Involved in complex cognitive processes, including formation and retrieval of memories.\n5. Emotion and motivation: Parts of the frontal lobe and limbic system within the cerebr play roles in emotional responses and drive.\n6. Higher cognitive functions: Such as thought, reasoning, problem-solving, planning, decision-making, and consciousness."
+        },
+        {
+          "section_id": "10. (a)",
+          "question": "Write short notes on the following: C4 pathway of photosynthesis and its significance in plants.",
+          "answer": "The C4 pathway is a photosynthetic adaptation in certain plants (C4 plants) that minimizes photorespiration and enhances photosynthetic efficiency, especially in hot, dry environments. It involves a spatial separation of initial carbon fixation and the Calvin cycle. CO2 is first fixed in mesophyll cells by the enzyme PEP carboxylase into a 4-carbon compound (e.g., oxaloacetate or malate). This 4-carbon compound is then transported to bundle-sheath cells, where CO2 is released and enters the Calvin cycle. This mechanism concentrates CO2 around RuBisCO in the bundle-sheath cells, reducing its exposure to oxygen and thus suppressing photorespiration. Significance: C4 plants have higher photosynthetic rates in high light and high temperatures, better water use efficiency, and can outcompete C3 plants in arid or semi-arid conditions, making them important in agriculture (e.g., maize, sugarcane)."
+        },
+        {
+          "section_id": "10. (b)",
+          "question": "Write short notes on the following: Major nitrogenous excretory products of animals",
+          "answer": "Animals excrete nitrogenous waste products, primarily from the breakdown of proteins and nucleic acids. The main forms are:\n1. Ammonia (NH3): Highly toxic and requires a large amount of water for dilution and excretion. Common in aquatic animals (e.g., fish, aquatic invertebrates) due to abundant water.\n2. Urea: Less toxic than ammonia and requires less water for excretion. Synthesized in the liver from ammonia (in the urea cycle). Common in mammals, amphibians, and cartilaginous fish. It's soluble in water.\n3. Uric Acid: Least toxic and requires very little water for excretion, excreted as a semi-solid paste. Common in birds, reptiles, and insects. This adaptation is crucial for water conservation, especially for animals in arid environments or those with shelled eggs."
+        },
+        {
+          "section_id": "10. (c)",
+          "question": "Write short notes on the following: Scientific method.",
+          "answer": "The scientific method is a systematic approach to understanding the natural world, characterized by observation, hypothesis formulation, experimentation, and analysis. It typically involves: \n1. Observation: Noticing a phenomenon or asking a question.\n2. Hypothesis: Proposing a testable explanation or prediction for the observation.\n3. Experimentation: Designing and conducting controlled experiments to test the hypothesis, collecting data.\n4. Analysis: Interpreting the data to determine if it supports or refutes the hypothesis.\n5. Conclusion: Formulating a conclusion based on the analysis, which may lead to revising the hypothesis or further experimentation. \nThis iterative process emphasizes objectivity, reproducibility, and critical evaluation, forming the foundation of scientific inquiry."
+        }
+      ]
+    }
+ ]}
+
+  
+
